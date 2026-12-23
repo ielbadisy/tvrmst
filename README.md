@@ -1,5 +1,5 @@
 
-# tvrmst
+# tvrmst <img src="man/figures/logo.png" align="right" height="139" alt="tvrmst hex logo: a bamboo stem" />
 
 [![CRAN
 status](https://www.r-pkg.org/badges/version/tvrmst)](https://CRAN.R-project.org/package=tvrmst)
